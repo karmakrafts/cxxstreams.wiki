@@ -18,6 +18,9 @@
 ### `Stream::for_each`
 ### `Stream::for_each_indexed`
 ### `Stream::peek`
+### `Stream::all_match`
+### `Stream::any_match`
+### `Stream::none_match`
 
 ## Stateful Operations
 ### `Stream::limit`
