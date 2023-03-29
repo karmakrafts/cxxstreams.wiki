@@ -22,6 +22,8 @@
 ### `Stream::all_match`
 ### `Stream::any_match`
 ### `Stream::none_match`
+### `Stream::deref_all`
+### `Stream::deref_not_null`
 
 ## Stateful Operations
 ### `Stream::limit`
