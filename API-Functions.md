@@ -9,6 +9,7 @@
 ## Stateless Operations
 ### `Stream::skip`
 ### `Stream::filter`
+### `Stream::filter_not_null`
 ### `Stream::map`
 ### `Stream::zip`
 ### `Stream::reduce`
