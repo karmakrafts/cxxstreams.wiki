@@ -1,22 +1,25 @@
 # Global Functions
-### `stream`
-### `owning`
-### `reverse`
-### `singlet`
-### `counting`
+### `cxxs::stream`
+### `cxxs::owning`
+### `cxxs::reverse`
+### `cxxs::singlet`
+### `cxxs::counting`
 
 # Member Functions
-### `skip`
-### `limit`
-### `distinct`
-### `filter`
-### `map`
-### `flat_map`
-### `zip`
-### `flat_zip`
-### `reduce`
-### `sum`
-### `chain`
-### `pre_chain`
-### `collect`
-### `collect_to_memory`
+## Stateless Operations
+### `Stream::skip`
+### `Stream::filter`
+### `Stream::map`
+### `Stream::zip`
+### `Stream::reduce`
+### `Stream::sum`
+### `Stream::collect`
+### `Stream::collect_to_memory`
+
+## Stateful Operations
+### `Stream::limit`
+### `Stream::distinct`
+### `Stream::flat_map`
+### `Stream::flat_zip`
+### `Stream::chain`
+### `Stream::pre_chain`
