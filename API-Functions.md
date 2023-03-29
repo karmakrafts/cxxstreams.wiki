@@ -16,6 +16,7 @@
 ### `Stream::collect`
 ### `Stream::collect_to_memory`
 ### `Stream::for_each`
+### `Stream::for_each_indexed`
 ### `Stream::peek`
 
 ## Stateful Operations
