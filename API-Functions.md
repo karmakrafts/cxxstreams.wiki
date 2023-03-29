@@ -6,8 +6,17 @@
 ### `counting`
 
 # Member Functions
-### `Stream::filter`
-### `Stream::map`
-### `Stream::flat_map`
-### `Stream::zip`
-### `Stream::flat_zip`
+### `skip`
+### `limit`
+### `distinct`
+### `filter`
+### `map`
+### `flat_map`
+### `zip`
+### `flat_zip`
+### `reduce`
+### `sum`
+### `chain`
+### `pre_chain`
+### `collect`
+### `collect_to_memory`
