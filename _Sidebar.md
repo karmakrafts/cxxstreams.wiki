@@ -1,1 +1,1 @@
-[<img src="https://git.karmakrafts.dev/uploads/-/system/group/avatar/5/letter-k__1_.png" width="5%"/>Discover Projects](https://git.karmakrafts.dev/explore)
+[<img src="https://git.karmakrafts.dev/uploads/-/system/group/avatar/5/letter-k__1_.png" width="12%"/>](https://git.karmakrafts.dev/explore)
