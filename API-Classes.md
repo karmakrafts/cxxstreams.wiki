@@ -1,19 +1,19 @@
 # Streamable Types
-### `IteratorStreamable`
-### `OwningIteratorStreamable`
-### `CountingStreamable`
-### `SingletStreamable`
+### `cxxs::IteratorStreamable`
+### `cxxs::OwningIteratorStreamable`
+### `cxxs::CountingStreamable`
+### `cxxs::SingletStreamable`
 
 # Stateless Stream Types
-### `Stream`
-### `BasicStream`
-### `FilteringStream`
-### `MappingStream`
-### `ZippingStream`
+### `cxxs::Stream`
+### `cxxs::BasicStream`
+### `cxxs::FilteringStream`
+### `cxxs::MappingStream`
+### `cxxs::ZippingStream`
 
 # Stateful Stream Types
-### `ChainingStream`
-### `DistinctStream`
-### `LimitingStream`
-### `FlatMappingStream`
-### `FlatZippingStream`
+### `cxxs::ChainingStream`
+### `cxxs::DistinctStream`
+### `cxxs::LimitingStream`
+### `cxxs::FlatMappingStream`
+### `cxxs::FlatZippingStream`
