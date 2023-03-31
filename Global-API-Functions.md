@@ -1,5 +1,7 @@
 ## `cxxs::stream`
 ```cpp
+template<typename T, template<typename, typename...> typename C>
+requires(std::is_copy_assignable_v<T> && concepts::is_const_iterable<C<T>>)
 cxxs::stream(const C<T>& container) noexcept -> BasicStream<IteratorStreamable<typename C<T>::const_iterator>>
 ```
 #### Type Parameters
@@ -10,6 +12,8 @@ cxxs::stream(const C<T>& container) noexcept -> BasicStream<IteratorStreamable<t
 
 ## `cxxs::owning`
 ```cpp
+template<typename T, template<typename, typename...> typename C>
+requires(std::is_copy_assignable_v<T> && concepts::is_const_iterable<C<T>>)
 cxxs::owning(C<T> container) noexcept -> BasicStream<OwningIteratorStreamable<typename C<T>::const_iterator>>
 ```
 #### Type Parameters
@@ -20,6 +24,8 @@ cxxs::owning(C<T> container) noexcept -> BasicStream<OwningIteratorStreamable<ty
 
 ## `cxxs::reverse`
 ```cpp
+template<typename T, template<typename, typename...> typename C>
+requires(std::is_copy_assignable_v<T> && concepts::is_const_iterable<C<T>>)
 cxxs::stream(const C<T>& container) noexcept -> BasicStream<IteratorStreamable<typename C<T>::const_iterator>>
 ```
 #### Type Parameters
@@ -30,6 +36,8 @@ cxxs::stream(const C<T>& container) noexcept -> BasicStream<IteratorStreamable<t
 
 ## `cxxs::singlet`
 ```cpp
+template<typename T>
+requires(std::is_copy_assignable_v<T>)
 cxxs::singlet(T element) noexcept -> BasicStream<SingletStreamable<T>>
 ```
 #### Type Parameters
@@ -39,6 +47,8 @@ cxxs::singlet(T element) noexcept -> BasicStream<SingletStreamable<T>>
 
 ## `cxxs::counting`
 ```cpp
+template<typename T>
+requires(std::is_copy_assignable_v<T>)
 cxxs::counting(T element, size_t max_count) noexcept -> BasicStream<CountingStreamable<T>>
 ```
 #### Type Parameters
