@@ -1,34 +1,46 @@
-# Global Functions
-
-### `cxxs::stream`
-(**const C&lt;T&gt;& container**) noexcept -&gt; **BasicStream&lt;IteratorStreamable&lt;typename C&lt;T&gt;::const_iterator&gt;**
+## `cxxs::stream`
+```cpp
+cxxs::stream(const C<T>& container) noexcept -> BasicStream<IteratorStreamable<typename C<T>::const_iterator>>
+```
 #### Type Parameters
 | Name           | Description                                            |
 |----------------|--------------------------------------------------------|
 | **T**          | The element type of the stream to be created.          |
 | **C**&lt;T&gt; | The container template type to create the stream from. |
 
-### `cxxs::owning`
+## `cxxs::owning`
+```cpp
+cxxs::owning(C<T> container) noexcept -> BasicStream<OwningIteratorStreamable<typename C<T>::const_iterator>>
+```
 #### Type Parameters
 | Name           | Description                                            |
 |----------------|--------------------------------------------------------|
 | **T**          | The element type of the stream to be created.          |
 | **C**&lt;T&gt; | The container template type to create the stream from. |
 
-### `cxxs::reverse`
+## `cxxs::reverse`
+```cpp
+cxxs::stream(const C<T>& container) noexcept -> BasicStream<IteratorStreamable<typename C<T>::const_iterator>>
+```
 #### Type Parameters
 | Name           | Description                                            |
 |----------------|--------------------------------------------------------|
 | **T**          | The element type of the stream to be created.          |
 | **C**&lt;T&gt; | The container template type to create the stream from. |
 
-### `cxxs::singlet`
+## `cxxs::singlet`
+```cpp
+cxxs::singlet(T element) noexcept -> BasicStream<SingletStreamable<T>>
+```
 #### Type Parameters
 | Name           | Description                                            |
 |----------------|--------------------------------------------------------|
 | **T**          | The element type of the stream to be created.          |
 
-### `cxxs::counting`
+## `cxxs::counting`
+```cpp
+cxxs::counting(T element, size_t max_count) noexcept -> BasicStream<CountingStreamable<T>>
+```
 #### Type Parameters
 | Name           | Description                                            |
 |----------------|--------------------------------------------------------|
