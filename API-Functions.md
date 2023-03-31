@@ -1,6 +1,7 @@
 # Global Functions
 
 ### `cxxs::stream`
+(**const C&lt;T&gt;& container**) noexcept -&gt; **BasicStream&lt;IteratorStreamable&lt;typename C&lt;T&gt;::const_iterator&gt;**
 #### Type Parameters
 | Name           | Description                                            |
 |----------------|--------------------------------------------------------|
