@@ -14,6 +14,7 @@
 ### `Stream::reduce`
 ### `Stream::sum`
 ### `Stream::collect`
+### `Stream::collect_sequence`
 ### `Stream::collect_to_memory`
 ### `Stream::for_each`
 ### `Stream::for_each_indexed`
