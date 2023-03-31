@@ -31,3 +31,4 @@
 ### `Stream::chain`
 ### `Stream::pre_chain`
 ### `Stream::drop_while`
+### `Stream::take_while`
