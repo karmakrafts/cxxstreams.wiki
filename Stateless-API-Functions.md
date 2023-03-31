@@ -1,4 +1,7 @@
+## `Stream::chain`
+## `Stream::pre_chain`
 ## `Stream::skip`
+
 ## `Stream::filter`
 #### Type Parameters
 | Name  | Description                         |
@@ -43,24 +46,6 @@
 
 ## `Stream::deref_all`
 ## `Stream::deref_not_null`
-## `Stream::limit`
-
-## `Stream::distinct`
-#### Type Parameters
-| Name  | Description                         |
-|-------|-------------------------------------|
-| **P** | The type of the predicate function. |
-
-## `Stream::flat_map`
-## `Stream::flat_zip`
-## `Stream::chain`
-## `Stream::pre_chain`
-
-## `Stream::drop_while`
-#### Type Parameters
-| Name  | Description                         |
-|-------|-------------------------------------|
-| **P** | The type of the predicate function. |
 
 ## `Stream::take_while`
 #### Type Parameters
