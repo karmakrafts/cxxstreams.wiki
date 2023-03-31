@@ -53,4 +53,6 @@
 |-------|-------------------------------------|
 | **P** | The type of the predicate function. |
 
+## `Stream::find_first`
+## `Stream::find_last`
 ## `Stream::count`
