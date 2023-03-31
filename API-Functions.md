@@ -6,7 +6,6 @@
 ### `cxxs::counting`
 
 # Member Functions
-## Stateless Operations
 ### `Stream::skip`
 ### `Stream::filter`
 ### `Stream::filter_not_null`
@@ -24,11 +23,10 @@
 ### `Stream::none_match`
 ### `Stream::deref_all`
 ### `Stream::deref_not_null`
-
-## Stateful Operations
 ### `Stream::limit`
 ### `Stream::distinct`
 ### `Stream::flat_map`
 ### `Stream::flat_zip`
 ### `Stream::chain`
 ### `Stream::pre_chain`
+### `Stream::drop_while`
