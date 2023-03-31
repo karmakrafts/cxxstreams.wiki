@@ -52,3 +52,5 @@
 | Name  | Description                         |
 |-------|-------------------------------------|
 | **P** | The type of the predicate function. |
+
+## `Stream::count`
