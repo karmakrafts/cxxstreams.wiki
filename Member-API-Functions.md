@@ -1,0 +1,69 @@
+## `Stream::skip`
+## `Stream::filter`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
+## `Stream::filter_not_null`
+
+## `Stream::map`
+#### Type Parameters
+| Name  | Description                                                          |
+|-------|----------------------------------------------------------------------|
+| **R** | The new element type of the returned stream and its mapper function. |
+| **M** | The type of the mapper function to be applied to every element.      |
+
+## `Stream::zip`
+## `Stream::reduce`
+## `Stream::sum`
+## `Stream::collect`
+## `Stream::collect_sequence`
+## `Stream::collect_to_memory`
+## `Stream::for_each`
+## `Stream::for_each_indexed`
+## `Stream::peek`
+
+## `Stream::all_match`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
+
+## `Stream::any_match`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
+
+## `Stream::none_match`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
+
+## `Stream::deref_all`
+## `Stream::deref_not_null`
+## `Stream::limit`
+
+## `Stream::distinct`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
+
+## `Stream::flat_map`
+## `Stream::flat_zip`
+## `Stream::chain`
+## `Stream::pre_chain`
+
+## `Stream::drop_while`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
+
+## `Stream::take_while`
+#### Type Parameters
+| Name  | Description                         |
+|-------|-------------------------------------|
+| **P** | The type of the predicate function. |
